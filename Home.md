@@ -1,4 +1,6 @@
-Welcome to the Midland Information Cluster, micMap fork.
+micMap
+----
+Welcome to the Midland Information Cluster map fork.
 
 Folks at birmingham.io and the Brumtech Slack (which now has a mic channel) decided we need to share more information about the tech scene in an around Birmingham with the rest of the world. Word-of-mouth works at meetup level but it doesn't scale well.
 
